@@ -1,0 +1,1 @@
+This page contains a list of achievements and goals that can be done in the survival mode of the WhyNot? game.
