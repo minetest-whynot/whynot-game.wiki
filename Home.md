@@ -6,11 +6,11 @@ The WhyNot? game can be enjoyed as both a survival challenge with many goals and
 
 ## Survival
 
-Upon entering the game, the player will see what appears to be a plain Mintetest Game. After a brief moment of exploration, harvesting grass and cutting trees, you may come across some vegetables. Those can be harvested and re-planted to begin farming and not starve. Paying close attention to the surroundings, sounds and weather effects bring additional ambience.
+Upon entering the game, the player will see what appears to be a plain Mintetest Game. After a brief moment of exploration, harvesting grass and cutting trees, you may come across some vegetables. Those can be harvested and re-planted to begin farming and be saved from starvation. Paying close attention to the surroundings, sounds and weather effects bring additional ambience.
 
-Before the night falls, you will want to find or create a simple shelter and a light source or get ready to fight some monsters. Be especially wary of ghosts as they are very strong for beginners. You'll notice that wielding a torch will illuminate the immediate surroundings. Craft some basic tools like a wood or stone pick axe to make your task easier. Crafting is similar to Minetest Game and Minecraft, albeit without the need for a crafting table.
+Before the night falls, you will want to find, create or dig a simple shelter, as well as a light source... or get ready to fight some monsters. Be especially wary of ghosts as they are very strong for beginners. The 'E' key can be held in order to run away faster from your foes. Wielding a torch instead of a tool or weapon will illuminate the immediate surroundings. Craft some basic tools like a wood or stone pick axe to increase your odds of survival. Crafting is similar to Minetest Game and Minecraft, albeit without the need for a crafting table. The shapes can be found in the craft guide.
 
-The next step is to start exploring and finding a suitable place for a more permanent settlement. Then one should begin digging deeper to get more and better minerals.
+When the sun rises again it is time resume exploration and find a suitable place for a more permanent settlement. Then one should begin digging deeper to get more and better minerals.
 
 ### Tracking Progress
 
@@ -28,7 +28,7 @@ Many tools have been added to the WhyNot? game that make life easier, and the ga
 
 ### Monsters
 
-The monsters from mobs_monster provide extra challenges, especially deep underground with the dungeon masters.
+The monsters from mobs_monster and ghosts provide extra challenges, especially deep underground with the dungeon masters.
 
 ### Exploration
 
