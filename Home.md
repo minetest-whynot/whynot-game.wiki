@@ -16,15 +16,15 @@ The next step is to start exploring and finding a suitable place for a more perm
 
 The WhyNot? game uses three main mechanisms to track progress: a progressive craft guide, and awards/achievements, and tool ranks.
 
-As new materials are discovered, new recipes become visible in the craft guide. Discovering new materials and items also unlocks help documentation to provide assistance when needed. As such, it is one of the goals of the WhyNot? game to find as many materials as possible, and craft all the items available to discover the whole crafting tree.
+As new materials are discovered, new recipes become visible in the craft guide. Discovering new materials and items also unlocks help documentation to provide assistance when needed. As such, it is one of the goals of the WhyNot? game to find as many materials as possible, and craft all the items available in order to discover the whole crafting tree.
 
-The second mechanism to track progress is the awards. The awards will not only guide you towards your next steps, it will give goals to achieve in completing the game.
+The second mechanism to track progress is the awards. The awards will not only guide you towards your next steps, it will give challenging goals to achieve in completing the game.
 
-Finally, tools and weapons can be repaired which in and of itself doesn't help save materials. However it allows them to level up! This makes them more resistant to wear, and more powerful too. To level up a tool, it must be used many more times than the usual wear and tear cycle. This is where repairing. Careful not to let them break though, as then the progress is gone.
+Finally, tools and weapons can be repaired which, by itself, doesn't help save materials. However it allows them to level up! This makes them more resistant to wear, and more powerful too. To level up a tool, it must be used many more times than the usual wear and tear cycle. This is where repairing comes in. A repaired tool or weapon will be returned to new, but it's experience (usage counter) remains. Careful not to let them break though, as then the progress is gone.
 
 ### Tools
 
-Many tools become available that make life easier, like those from mods like ccompass, engrave, flyingcarpet, handholds, helicopter, maidroid, orbs_of_time, rainbowswords, subspacewalker, (boost_cart as mesecons-enabled replacement for of MTG-carts). For communication or minigames a laptop can be crafted and used.
+Many tools have been added to the WhyNot? game that make life easier, and the game play more enjoyable. For example, those from mods like ccompass, engrave, flyingcarpet, handholds, helicopter, maidroid, orbs_of_time, rainbowswords, subspacewalker, (boost_cart as mesecons-enabled replacement for of MTG-carts). For communication or mini-games a laptop can also be crafted and used.
 
 ### Monsters
 
@@ -36,6 +36,8 @@ TODO
 
 ### Creative Crafting and Building
 
-During the game, many craftable decorative stuff from mods like like abriglass, homedecor, mydoors, myroofs, princess, ts_furniture, curtain, flower_pot, realchess, campfire, dice2, heads, mtg_plus, plasticbox, slats, and more!
+The WhyNot? game contains many craftable decorative items, furniture, and building materials from mods like like abriglass, homedecor, mydoors, myroofs, princess, ts_furniture, curtain, flower_pot, realchess, campfire, dice2, heads, mtg_plus, plasticbox, slats, and more!
 
-You can weave clothes with cotton, and color them with dyes. Some but not all of mesecons is also available to build machines.
+You can also craft many types of armours, and weave clothes with cotton, and color them with dyes.
+
+Some but not all of mesecons is also available to build machines.
