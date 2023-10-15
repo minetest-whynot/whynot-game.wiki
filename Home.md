@@ -34,7 +34,7 @@ The monsters from mobs_monster and ghosts provide extra challenges, especially d
 
 The exploration experience in WhyNot is seemingly very similar to Minetest Game at first. One of the first thing to notice is a deeper dirt and sand layer to dig before getting to rock. Tall mountains also have a novel look with a snowy top. With a bit of patience and hard work, a greater variety of dungeons may be found. While digging underground, ores are not available immediately. Rock, bronze, and steel tools will each need to be used longer and repaired to make it to the deeper layers. Back to top-side again, an airplane can be built to reach floating islands.
 
-### Creative Crafting and Building
+## Creative Crafting and Building
 
 The WhyNot? game contains many craftable decorative items, furniture, and building materials from mods like like abriglass, homedecor, mydoors, myroofs, princess, ts_furniture, curtain, flower_pot, realchess, campfire, dice2, heads, mtg_plus, plasticbox, slats, and more!
 
