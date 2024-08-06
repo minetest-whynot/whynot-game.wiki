@@ -39,3 +39,5 @@ In those cases, a major update should be performed *for a single mod* as follows
 Most of the content in WhyNot? will be translated upstream. There are some exceptions, like the WhyNot? awards, or the contentDB strings. In these cases, we rely on Weblate for community translations at https://hosted.weblate.org/projects/whynot-game-for-minetest/
 
 However, since Weblate does not support Minetest's translation file format, the maintainers must follow the instructions outlined in https://codeberg.org/Wuzzy/Repixture/src/branch/master/DEV_TRANSLATION_WORKFLOW.md, using the tools in https://codeberg.org/Wuzzy/Minetest_Translation_Tools and https://github.com/minetest/modtools.
+
+Additionally, the Weblate commits are pushed to the translations branch. As such these changes will not be automatically merged into the game. There is an additional merge needed from the translations branch to the main one for translation changes to appear in the game.
