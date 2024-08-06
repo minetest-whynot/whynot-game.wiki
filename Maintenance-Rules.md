@@ -40,4 +40,4 @@ Most of the content in WhyNot? will be translated upstream. There are some excep
 
 However, since Weblate does not support Minetest's translation file format, the maintainers must follow the instructions outlined in https://codeberg.org/Wuzzy/Repixture/src/branch/master/DEV_TRANSLATION_WORKFLOW.md, using the tools in https://codeberg.org/Wuzzy/Minetest_Translation_Tools and https://github.com/minetest/modtools.
 
-Additionally, the Weblate commits are pushed to the translations branch. As such these changes will not be automatically merged into the game. There is an additional merge needed from the translations branch to the main one for translation changes to appear in the game.
+Additionally, the Weblate commits are pushed to the _translations_ branch. As such these changes will not be automatically merged into the game. There is an additional merge needed from the _translations_ branch to the _main_ one for translation changes to appear in the game.
