@@ -33,3 +33,9 @@ In those cases, a major update should be performed *for a single mod* as follows
 1. Push the new branch, and create a pull request detailing the nature of the changes, why they are considered *major*, and why they should be included. Link the issue created in (1) by using the appropriate Github [keywords](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue).
 1. Once the pull request is completed, draft a new [release](https://github.com/minetest-whynot/whynot-game/releases) .
     1. In "Choose a tag", type the date in YYYY-MM-DD format. Use the same for the release title. In the description, simply use the "Generate release notes" which will include the pull request details, a link to the list of commits, and diff changes since the previous release.
+
+## Translation
+
+Most of the content in WhyNot? will be translated upstream. There are some exceptions, like the WhyNot? awards, or the contentDB strings. In these cases, we rely on Weblate for community translations at https://hosted.weblate.org/projects/whynot-game-for-minetest/
+
+However, since Weblate does not support Minetest's translation file format, the maintainers must follow the instructions outlined in https://codeberg.org/Wuzzy/Repixture/src/branch/master/DEV_TRANSLATION_WORKFLOW.md, using the tools in https://codeberg.org/Wuzzy/Minetest_Translation_Tools and https://github.com/minetest/modtools.
